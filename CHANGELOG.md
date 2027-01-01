@@ -1,5 +1,10 @@
 # Changelog
 
+## [v3.5.3](https://github.com/k1LoW/sheer-heart-attack/compare/v3.5.2...v3.5.3) - 2027-01-01
+
+### Other Changes
+- chore(deps): bump the dependencies group across 1 directory with 5 updates by @dependabot[bot] in https://github.com/k1LoW/sheer-heart-attack/pull/117
+
 ## [v3.5.2](https://github.com/k1LoW/sheer-heart-attack/compare/v3.5.1...v3.5.2) - 2026-09-30
 
 ### Other Changes
